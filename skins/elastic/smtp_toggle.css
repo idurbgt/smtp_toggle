@@ -1,0 +1,76 @@
+/**
+ * CSS styles for SMTP Toggle Plugin - Elastic skin
+ * Author: PT. Sentra Data
+ */
+
+/* SMTP Service section styling */
+.smtp-service-section {
+    margin: 0.5rem 0;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    background: #f9f9f9;
+}
+
+.smtp-service-section fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.smtp-service-section legend {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+/* Checkbox styling */
+.smtp-service-section input[type="checkbox"] {
+    margin-right: 0.5rem;
+    vertical-align: middle;
+}
+
+.smtp-service-section label {
+    font-weight: normal;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+}
+
+/* Status indicator */
+.smtp-status-indicator {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-left: 0.5rem;
+}
+
+.smtp-status-indicator.enabled {
+    background-color: #28a745;
+}
+
+.smtp-status-indicator.disabled {
+    background-color: #dc3545;
+}
+
+/* Description text */
+.smtp-service-description {
+    margin-top: 0.5rem;
+    font-size: 0.9em;
+    color: #666;
+    font-style: italic;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .smtp-service-section {
+        margin: 0.25rem 0;
+        padding: 0.75rem;
+    }
+
+    .smtp-service-section legend {
+        font-size: 1em;
+    }
+}
